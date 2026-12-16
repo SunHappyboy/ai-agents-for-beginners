@@ -16,6 +16,9 @@ mcp[cli]==2.3.0
 # OpenAI - Responses API requires >=1.108.1
 openai>=1.108.1
 
+# Pydantic - structured outputs in mini_agent.py (also a dependency of openai)
+pydantic
+
 # Data & Utilities
 httpx
 ipykernel
